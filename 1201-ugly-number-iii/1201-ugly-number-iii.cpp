@@ -3,6 +3,7 @@ public:
     typedef long long ll;
     ll ab, bc, ac, abc;
     ll countUglyNumbers(ll n, ll a, ll b, ll c){
+        // principle of inclusion and exclusion
         ll count = n/a + n/b + n/c;
         count -= n/ab;
         count -= n/bc;
@@ -11,6 +12,7 @@ public:
         return count;
     }
     int nthUglyNumber(int n, int a, int b, int c) {
+        // binary search 
         ab = lcm(1LL*a, 1LL*b);
         bc = lcm(1LL*b, 1LL*c);
         ac = lcm(1LL*a, 1LL*c);

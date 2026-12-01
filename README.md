@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/0241-different-ways-to-add-parentheses) |
 | [0368-largest-divisible-subset](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [1201-ugly-number-iii](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/3934-smallest-unique-subarray) |
 ## Sorting
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -227,4 +230,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2612-minimum-reverse-operations](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/2612-minimum-reverse-operations) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Snehabojja2007/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
